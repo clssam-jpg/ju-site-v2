@@ -1182,3 +1182,11 @@ body{font-size:16px}
 .slide .bg::after,.slide .orb,.slide .scrim{display:none}
 .band{background:var(--red-dark)}
 .band::before,.band::after{display:none}
+
+/* flat panels, badges and buttons */
+.pcard-side{background:var(--red-dark)}
+.vm-vision{background:var(--red-dark)}
+.vm-mission{background:var(--ink)}
+.hub-btn[aria-selected="true"]{background:var(--red-dark);box-shadow:none}
+.story-step .n,.vm-step .n,.as-step .no,.car-steps li::before,.car-cta{background:var(--red-dark)}
+.car-cta{box-shadow:none}
